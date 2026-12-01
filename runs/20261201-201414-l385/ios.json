@@ -1,0 +1,28 @@
+{
+  "job": "ios",
+  "runId": "20261201-201414-l385",
+  "url": "https://purehealthresearch.com/",
+  "shots": [
+    {
+      "browser": "iphone",
+      "label": "iPhone Safari",
+      "engine": "WebKit",
+      "real": true,
+      "size": "375x812",
+      "file": "iphone-375x812.png",
+      "kind": "device",
+      "device": "iPhone 13 mini (iOS 26.5, Simulator)",
+      "version": "iOS 26.5",
+      "dpr": 3,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "insetTopCss": 50,
+      "insetBottomCss": 110,
+      "consoleErrors": [],
+      "failedRequests": [],
+      "note": "Real iPhone Safari screenshot of the first screen. Console errors aren't available."
+    }
+  ]
+}
