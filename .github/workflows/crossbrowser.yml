@@ -1,0 +1,160 @@
+# QA Toolkit · Cross-Browser tab
+# Started by the toolkit (workflow_dispatch). Each job captures screenshots and publishes them to
+# the "qa-results" branch under runs/<run_id>/, where the toolkit picks them up and compares them.
+# Free for public repositories (standard GitHub-hosted runners).
+name: Cross-browser screenshots
+run-name: "Cross-browser ${{ inputs.run_id }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: Run id (set by QA Toolkit)
+        required: true
+        type: string
+      url:
+        description: Page URL
+        required: true
+        type: string
+      browsers:
+        description: Comma-separated - chrome, edge, firefox, webkit, safari
+        type: string
+        default: chrome,edge,firefox,webkit,safari
+      sizes:
+        description: Comma-separated WxH sizes
+        type: string
+        default: 1920x1080,768x1024,375x812
+      full_page:
+        description: Full-page screenshots (true/false)
+        type: string
+        default: "true"
+      hide_banners:
+        description: Hide cookie/consent banners (true/false)
+        type: string
+        default: "true"
+      ios:
+        description: Real iPhone Safari in the iOS Simulator (true/false)
+        type: string
+        default: "true"
+      android:
+        description: Real Android Chrome in the Android Emulator (true/false)
+        type: string
+        default: "true"
+
+permissions:
+  contents: write
+
+env:
+  QA_RUN_ID: ${{ inputs.run_id }}
+  QA_URL: ${{ inputs.url }}
+  QA_BROWSERS: ${{ inputs.browsers }}
+  QA_SIZES: ${{ inputs.sizes }}
+  QA_FULL_PAGE: ${{ inputs.full_page }}
+  QA_HIDE_BANNERS: ${{ inputs.hide_banners }}
+  QA_OUT: out
+
+jobs:
+  browsers:
+    name: Chrome, Edge, Firefox, WebKit
+    if: contains(inputs.browsers, 'chrome') || contains(inputs.browsers, 'edge') || contains(inputs.browsers, 'firefox') || contains(inputs.browsers, 'webkit')
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      QA_JOB: browsers
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright
+        working-directory: crossbrowser
+        run: npm install --no-audit --no-fund
+      - name: Install browsers
+        working-directory: crossbrowser
+        run: |
+          list="chromium"
+          case ",$QA_BROWSERS," in *,firefox,*) list="$list firefox" ;; esac
+          case ",$QA_BROWSERS," in *,webkit,*) list="$list webkit" ;; esac
+          npx playwright install --with-deps $list
+          case ",$QA_BROWSERS," in *,edge,*) npx playwright install msedge || echo "::warning::Edge could not be installed" ;; esac
+      - name: Capture screenshots
+        run: node crossbrowser/capture.mjs
+      - name: Publish results
+        if: always()
+        run: bash crossbrowser/publish.sh browsers out
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  safari:
+    name: Safari (macOS)
+    if: contains(inputs.browsers, 'safari')
+    runs-on: macos-latest
+    timeout-minutes: 20
+    env:
+      QA_JOB: safari
+    steps:
+      - uses: actions/checkout@v4
+      - name: Enable Safari automation
+        run: sudo safaridriver --enable
+      - name: Install Selenium
+        run: python3 -m pip install --quiet selenium || python3 -m pip install --quiet --break-system-packages selenium
+      - name: Capture screenshots
+        run: python3 crossbrowser/safari.py
+      - name: Publish results
+        if: always()
+        run: bash crossbrowser/publish.sh safari out
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  ios:
+    name: iPhone Safari (Simulator)
+    if: inputs.ios == 'true'
+    runs-on: macos-latest
+    timeout-minutes: 25
+    env:
+      QA_JOB: ios
+    steps:
+      - uses: actions/checkout@v4
+      - name: Capture in the iOS Simulator
+        run: bash crossbrowser/ios.sh
+      - name: Publish results
+        if: always()
+        run: bash crossbrowser/publish.sh ios out
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  android:
+    name: Android Chrome (Emulator)
+    if: inputs.android == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      QA_JOB: android
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install Playwright
+        working-directory: crossbrowser
+        run: npm install --no-audit --no-fund
+      - name: Enable KVM (hardware acceleration for the emulator)
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Capture in Android Chrome
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          target: google_apis
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
+          script: bash crossbrowser/android.sh
+      - name: Publish results
+        if: always()
+        run: bash crossbrowser/publish.sh android out
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
