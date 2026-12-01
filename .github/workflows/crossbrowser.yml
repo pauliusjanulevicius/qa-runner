@@ -79,47 +79,51 @@ jobs:
           case ",$QA_BROWSERS," in *,edge,*) npx playwright install msedge || echo "::warning::Edge could not be installed" ;; esac
       - name: Capture screenshots
         run: node crossbrowser/capture.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Publish results
         if: always()
         run: bash crossbrowser/publish.sh browsers out
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-  safari:
-    name: Safari (macOS)
-    if: contains(inputs.browsers, 'safari')
+  # Safari and the iPhone Simulator share one Mac machine: GitHub's free Macs are often busy,
+  # and needing one instead of two makes it much less likely that a job is dropped.
+  mac:
+    name: Safari + iPhone (macOS)
+    if: contains(inputs.browsers, 'safari') || inputs.ios == 'true'
     runs-on: macos-latest
-    timeout-minutes: 20
-    env:
-      QA_JOB: safari
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+      # --- Safari (macOS)
       - name: Enable Safari automation
+        if: contains(inputs.browsers, 'safari')
         run: sudo safaridriver --enable
       - name: Install Selenium
+        if: contains(inputs.browsers, 'safari')
         run: python3 -m pip install --quiet selenium || python3 -m pip install --quiet --break-system-packages selenium
-      - name: Capture screenshots
+      - name: Capture Safari
+        if: contains(inputs.browsers, 'safari')
         run: python3 crossbrowser/safari.py
-      - name: Publish results
-        if: always()
-        run: bash crossbrowser/publish.sh safari out
+        env:
+          QA_JOB: safari
+          QA_OUT: out-safari
+      - name: Publish Safari results
+        if: ${{ !cancelled() && contains(inputs.browsers, 'safari') }}
+        run: bash crossbrowser/publish.sh safari out-safari
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-  ios:
-    name: iPhone Safari (Simulator)
-    if: inputs.ios == 'true'
-    runs-on: macos-latest
-    timeout-minutes: 25
-    env:
-      QA_JOB: ios
-    steps:
-      - uses: actions/checkout@v4
+      # --- iPhone Safari (Simulator); runs even if Safari failed
       - name: Capture in the iOS Simulator
+        if: ${{ !cancelled() && inputs.ios == 'true' }}
         run: bash crossbrowser/ios.sh
-      - name: Publish results
-        if: always()
-        run: bash crossbrowser/publish.sh ios out
+        env:
+          QA_JOB: ios
+          QA_OUT: out-ios
+      - name: Publish iPhone results
+        if: ${{ !cancelled() && inputs.ios == 'true' }}
+        run: bash crossbrowser/publish.sh ios out-ios
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
