@@ -174,6 +174,177 @@
           "error": "net::ERR_BLOCKED_BY_ORB"
         }
       ]
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "158.0.4370.45",
+      "size": "1920x1080",
+      "file": "edge-1920x1080.png",
+      "kind": "full",
+      "loadMs": 1939,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 12313,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "parseSessionTagSearch is not defined",
+        "mergeAcceptedTags is not defined",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=6bb2c0c53e54bf2c43c31ca8efb1112a9feb23554e5e02d7379e38bf4e534ece_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "158.0.4370.45",
+      "size": "768x1024",
+      "file": "edge-768x1024.png",
+      "kind": "full",
+      "loadMs": 2145,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 14486,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "parseSessionTagSearch is not defined",
+        "mergeAcceptedTags is not defined",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=07f939637a166fdff028e7b4ff24a9b61c09d95c60af37df8619092b99f99bcf_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "158.0.4370.45",
+      "size": "375x812",
+      "file": "edge-375x812.png",
+      "kind": "full",
+      "loadMs": 1886,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 16345,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "mergeAcceptedTags is not defined",
+        "parseSessionTagSearch is not defined",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=ff8ae1989c4fc5556eb6d2c9d02a8c2612913f3750368d2546fdca0f9d261bf1_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
     }
   ]
 }
