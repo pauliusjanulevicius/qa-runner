@@ -58,14 +58,14 @@ jobs:
     name: Chrome, Edge, Firefox, WebKit
     if: contains(inputs.browsers, 'chrome') || contains(inputs.browsers, 'edge') || contains(inputs.browsers, 'firefox') || contains(inputs.browsers, 'webkit')
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 45
     env:
       QA_JOB: browsers
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
       - name: Install Playwright
         working-directory: crossbrowser
         run: npm install --no-audit --no-fund
@@ -95,7 +95,7 @@ jobs:
     runs-on: macos-latest
     timeout-minutes: 40
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       # --- Safari (macOS)
       - name: Enable Safari automation
         if: contains(inputs.browsers, 'safari')
@@ -135,10 +135,10 @@ jobs:
     env:
       QA_JOB: android
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
-          node-version: 20
+          node-version: 22
       - name: Install Playwright
         working-directory: crossbrowser
         run: npm install --no-audit --no-fund
