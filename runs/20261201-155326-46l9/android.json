@@ -1,0 +1,53 @@
+{
+  "job": "android",
+  "runId": "20261201-155326-46l9",
+  "url": "https://purehealthresearch.com/",
+  "startedAt": "2026-12-01T15:55:24.643Z",
+  "shots": [
+    {
+      "browser": "android",
+      "label": "Android Chrome",
+      "engine": "Blink",
+      "real": true,
+      "size": "375x812",
+      "file": "android-375x812.png",
+      "device": "sdk_gphone64_x86_64 (emulator)",
+      "version": "113.0.0.0",
+      "kind": "full",
+      "loadMs": 29340,
+      "viewport": {
+        "w": 375,
+        "h": 689
+      },
+      "pageHeight": 16380,
+      "overflowX": 0,
+      "consoleErrors": [
+        "parseSessionTagSearch is not defined",
+        "Failed to load resource: the server responded with a status of 404 ()",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=d11f766ade13cad20f31be6ceaa8c97d680ff3d9b3af2e47eb955b0498b95187_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=d11f766ade13cad20f31be6ceaa8c97d680ff3d9b3af2e47eb955b0498b95187_20261201",
+          "status": 0,
+          "error": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://form.jotform.com/261973221578060",
+          "status": 0,
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-01T15:56:33.509Z"
+}
