@@ -1,0 +1,72 @@
+{
+  "job": "safari",
+  "runId": "20261201-201414-l385",
+  "url": "https://purehealthresearch.com/",
+  "startedAt": "2026-12-01T20:24:31.686620Z",
+  "shots": [
+    {
+      "browser": "safari",
+      "label": "Safari",
+      "engine": "WebKit",
+      "real": true,
+      "version": "27.2",
+      "size": "1920x1080",
+      "file": "safari-1920x1080.png",
+      "kind": "screen",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "note": "Real Safari captures the first screen only (WebDriver limitation). Console errors aren't available.",
+      "loadMs": 27236,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 12362,
+      "overflowX": 0,
+      "dpr": 1
+    },
+    {
+      "browser": "safari",
+      "label": "Safari",
+      "engine": "WebKit",
+      "real": true,
+      "version": "27.2",
+      "size": "768x1024",
+      "file": "safari-768x1024.png",
+      "kind": "screen",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "note": "Real Safari captures the first screen only (WebDriver limitation). Console errors aren't available.",
+      "loadMs": 21558,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 14268,
+      "overflowX": 0,
+      "dpr": 1
+    },
+    {
+      "browser": "safari",
+      "label": "Safari",
+      "engine": "WebKit",
+      "real": true,
+      "version": "27.2",
+      "size": "375x812",
+      "file": "safari-375x812.png",
+      "kind": "screen",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "note": "Real Safari captures the first screen only (WebDriver limitation). Console errors aren't available.",
+      "loadMs": 22546,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 15209,
+      "overflowX": 0,
+      "dpr": 1
+    }
+  ],
+  "finishedAt": "2026-12-01T20:26:13.336293Z"
+}
