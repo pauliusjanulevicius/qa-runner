@@ -14,6 +14,12 @@ BANNER_CSS = """#onetrust-consent-sdk,#onetrust-banner-sdk,.onetrust-pc-dark-fil
 #cookie-law-info-bar,.cky-consent-container,#truste-consent-track,#sp_message_container,.fc-consent-root,#cmpbox,#cmpbox2,
 [class*="cookie-banner" i],[id*="cookie-banner" i],[class*="consent-banner" i],[id*="consent-banner" i]{display:none!important;visibility:hidden!important}
 *,*::before,*::after{animation-duration:0s!important;animation-delay:0s!important;transition:none!important;caret-color:transparent!important}"""
+# The Mac VM shows classic scrollbars, which take ~15px of width and shift the layout; Chrome's screenshots have none.
+NO_SCROLLBARS = """html{scrollbar-width:none!important}::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}"""
+
+SCROLL_THROUGH = """var done = arguments[arguments.length - 1];
+var step = Math.max(200, Math.floor(innerHeight * 0.8)), max = Math.min(document.documentElement.scrollHeight, 15000), y = 0;
+(function next() { if (y >= max) { scrollTo(0, 0); return setTimeout(done, 800); } scrollTo(0, y); y += step; setTimeout(next, 150); })();"""
 
 result = {"job": JOB, "runId": os.environ.get("QA_RUN_ID", "local"), "url": URL,
           "startedAt": datetime.datetime.utcnow().isoformat() + "Z", "shots": []}
@@ -33,6 +39,9 @@ except Exception as e:  # noqa: BLE001
     raise SystemExit(0)
 
 version = driver.capabilities.get("browserVersion", "")
+driver.set_page_load_timeout(90)
+driver.set_script_timeout(60)
+add_style = "var s=document.createElement('style');s.textContent=arguments[0];document.head.appendChild(s);"
 for s in SIZES:
     w, h = [int(x) for x in s.lower().split("x")]
     shot = {"browser": "safari", "label": "Safari", "engine": "WebKit", "real": True, "version": version,
@@ -46,15 +55,25 @@ for s in SIZES:
         t0 = time.time()
         driver.get(URL)
         shot["loadMs"] = int((time.time() - t0) * 1000)
-        time.sleep(3)
-        if HIDE:
-            driver.execute_script("var s=document.createElement('style');s.textContent=arguments[0];document.head.appendChild(s);", BANNER_CSS)
-        time.sleep(1)
+        # Wait for the page to finish (pages that never finish still get captured after 20 s).
+        end = time.time() + 20
+        while time.time() < end and driver.execute_script("return document.readyState") != "complete":
+            time.sleep(0.5)
+        driver.execute_script(add_style, NO_SCROLLBARS + (BANNER_CSS if HIDE else ""))
+        try:  # scroll through once so lazy images / sections render, like the other browsers
+            driver.execute_async_script(SCROLL_THROUGH)
+        except Exception:  # noqa: BLE001
+            driver.execute_script("scrollTo(0, 0)")
+        time.sleep(2)
         m = driver.execute_script("""return {vw: innerWidth, vh: innerHeight, ph: document.documentElement.scrollHeight,
-            ox: Math.max(0, document.documentElement.scrollWidth - innerWidth), dpr: devicePixelRatio}""")
-        shot.update({"viewport": {"w": m["vw"], "h": m["vh"]}, "pageHeight": m["ph"], "overflowX": m["ox"], "dpr": m["dpr"]})
+            ox: Math.max(0, document.documentElement.scrollWidth - innerWidth), dpr: devicePixelRatio,
+            sw: screen.availWidth, sh: screen.availHeight}""")
+        shot.update({"viewport": {"w": m["vw"], "h": m["vh"]}, "pageHeight": m["ph"], "overflowX": m["ox"], "dpr": m["dpr"],
+                     "screen": {"w": m["sw"], "h": m["sh"]}})
         if m["vw"] != w:
-            shot["note"] += f" The macOS screen only allowed a {m['vw']}px wide window."
+            shot["note"] += f" Safari's window was {m['vw']}px wide instead of {w}px (the Mac's screen is {m['sw']}×{m['sh']})."
+        elif m["vh"] < h:
+            shot["note"] += f" The Mac's screen is {m['sw']}×{m['sh']}, so only the top {m['vh']}px could be shown."
         driver.save_screenshot(os.path.join(OUT, shot["file"]))
     except Exception as e:  # noqa: BLE001
         shot["error"] = str(e).splitlines()[0]

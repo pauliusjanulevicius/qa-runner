@@ -2,7 +2,7 @@
 // Runs on ubuntu-latest in GitHub Actions. Writes <out>/<job>.json plus one PNG per shot.
 import { chromium, firefox, webkit, devices } from 'playwright';
 import path from 'node:path';
-import { env, watch, loadAndPrepare, screenshot, writeResult, parseSize, publishNow } from './common.mjs';
+import { env, watch, loadAndPrepare, screenshot, writeResult, parseSize, publishNow, withTimeout, SHOT_LIMIT_MS } from './common.mjs';
 
 const BROWSERS = {
   chrome: { label: 'Chrome', engine: 'Blink', launch: () => chromium.launch({ channel: 'chrome' }) },
@@ -30,11 +30,15 @@ function contextOptions(browser, size) {
 
 const result = { job: env.job, runId: env.runId, url: env.url, startedAt: new Date().toISOString(), shots: [] };
 
+async function launch(def) {
+  return withTimeout(def.launch(), 90000, `Starting ${def.label}`);
+}
+
 for (const key of env.browsers.filter((b) => BROWSERS[b])) {
   const def = BROWSERS[key];
   let browser;
   try {
-    browser = await def.launch();
+    browser = await launch(def);
   } catch (e) {
     for (const s of env.sizes) result.shots.push({ browser: key, label: def.label, engine: def.engine, size: s, error: `Could not start ${def.label}: ${String(e.message || e).split('\n')[0]}` });
     await writeResult(result);
@@ -45,26 +49,41 @@ for (const key of env.browsers.filter((b) => BROWSERS[b])) {
   for (const s of env.sizes) {
     const size = parseSize(s);
     const shot = { browser: key, label: def.label, engine: def.engine, version, size: size.key, file: `${key}-${size.key}.png` };
-    const context = await browser.newContext(contextOptions(key, size));
-    const page = await context.newPage();
-    const { consoleErrors, failedRequests } = watch(page);
+    const started = Date.now();
+    let context, stuck = false;
+    let logs = { consoleErrors: [], failedRequests: [] };
     try {
-      const m = await loadAndPrepare(page, env.url);
-      shot.kind = await screenshot(page, path.join(env.out, shot.file), m.pageHeight, m.viewport);
-      Object.assign(shot, m, { dpr: 1 });
+      if (!browser) browser = await launch(def); // the previous size got stuck and the browser was restarted
+      context = await withTimeout(browser.newContext(contextOptions(key, size)), 30000, 'Opening a browser tab');
+      const page = await withTimeout(context.newPage(), 30000, 'Opening a browser tab');
+      logs = watch(page);
+      await withTimeout((async () => {
+        const m = await loadAndPrepare(page, env.url);
+        shot.kind = await screenshot(page, path.join(env.out, shot.file), m.pageHeight, m.viewport);
+        Object.assign(shot, m, { dpr: 1 });
+      })(), SHOT_LIMIT_MS, `${def.label} at ${size.key}`);
     } catch (e) {
-      shot.error = String(e.message || e).split('\n')[0];
+      stuck = !!e.timeout;
+      shot.error = stuck
+        ? `${def.label} got stuck on this page and was stopped after ${Math.round((Date.now() - started) / 1000)}s (the page kept loading or rendering).`
+        : String(e.message || e).split('\n')[0];
       delete shot.file;
     }
-    shot.consoleErrors = consoleErrors;
-    shot.failedRequests = failedRequests;
+    shot.consoleErrors = logs.consoleErrors;
+    shot.failedRequests = logs.failedRequests;
     result.shots.push(shot);
-    await context.close();
+    // Close the tab; if even that hangs, restart the browser for the next size.
+    const closed = context ? await withTimeout(context.close(), 15000, 'Closing the tab').then(() => true, () => false) : true;
+    if (stuck || !closed) {
+      await withTimeout(browser.close(), 15000, 'Closing the browser').catch(() => {});
+      browser = null;
+    }
     await writeResult(result); // keep partial results if a later browser crashes
-    console.log(`${def.label} ${size.key}: ${shot.error ? 'ERROR ' + shot.error : 'ok'}`);
+    console.log(`${def.label} ${size.key}: ${shot.error ? 'ERROR ' + shot.error : 'ok'} (${Math.round((Date.now() - started) / 1000)}s)`);
   }
-  await browser.close();
+  if (browser) await withTimeout(browser.close(), 15000, 'Closing the browser').catch(() => {});
   publishNow(); // this browser's screenshots appear in the toolkit now, not when every browser is done
 }
 result.finishedAt = new Date().toISOString();
 await writeResult(result);
+process.exit(0); // don't wait for a stuck browser process

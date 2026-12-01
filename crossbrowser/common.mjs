@@ -16,6 +16,18 @@ export const env = {
 };
 
 export const MAX_HEIGHT = 15000; // cap very long pages so screenshots stay manageable
+// Hard limit for one screenshot (load + prepare + capture). A browser that gets stuck on a page
+// gives up on that size instead of blocking the whole job until GitHub cancels it.
+export const SHOT_LIMIT_MS = (Number(process.env.QA_SHOT_TIMEOUT) || 150) * 1000;
+
+/** Reject if `promise` doesn't settle within `ms`. */
+export function withTimeout(promise, ms, what) {
+  let timer;
+  return Promise.race([
+    promise.finally(() => clearTimeout(timer)),
+    new Promise((_, reject) => { timer = setTimeout(() => reject(Object.assign(new Error(`${what} took longer than ${Math.round(ms / 1000)}s`), { timeout: true })), ms); }),
+  ]);
+}
 
 // Common cookie / consent banners (OneTrust, Cookiebot, Usercentrics, Didomi, Quantcast, Osano, Complianz, …).
 export const BANNER_CSS = `
@@ -43,36 +55,38 @@ export function watch(page) {
 
 /** Load the page, trigger lazy content, hide banners, freeze animations, then measure. */
 export async function loadAndPrepare(page, url) {
+  page.setDefaultTimeout(30000);
   const t0 = Date.now();
   await page.goto(url, { waitUntil: 'load', timeout: 60000 });
   const loadMs = Date.now() - t0;
   await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
-  if (env.hideBanners) await page.addStyleTag({ content: BANNER_CSS }).catch(() => {});
-  await page.addStyleTag({ content: FREEZE_CSS }).catch(() => {});
+  // addStyleTag waits for the style's load event, which some pages / engines never fire: cap it.
+  if (env.hideBanners) await withTimeout(page.addStyleTag({ content: BANNER_CSS }), 5000, 'Hiding banners').catch(() => {});
+  await withTimeout(page.addStyleTag({ content: FREEZE_CSS }), 5000, 'Freezing animations').catch(() => {});
   // Scroll through the page so lazy-loaded images/sections render, then back to the top.
-  await page.evaluate(async (max) => {
+  await withTimeout(page.evaluate(async (max) => {
     const step = Math.max(200, Math.floor(window.innerHeight * 0.8));
     for (let y = 0; y < Math.min(document.documentElement.scrollHeight, max); y += step) {
       window.scrollTo(0, y);
       await new Promise((r) => setTimeout(r, 120));
     }
     window.scrollTo(0, 0);
-  }, MAX_HEIGHT).catch(() => {});
+  }, MAX_HEIGHT), 40000, 'Scrolling through the page').catch(() => {});
   await page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => {});
   await page.waitForTimeout(800);
-  const m = await page.evaluate(() => ({
+  const m = await withTimeout(page.evaluate(() => ({
     viewport: { w: window.innerWidth, h: window.innerHeight },
     pageHeight: document.documentElement.scrollHeight,
     overflowX: Math.max(0, document.documentElement.scrollWidth - window.innerWidth),
-  }));
+  })), 15000, 'Measuring the page');
   return { loadMs, ...m };
 }
 
 export async function screenshot(page, file, pageHeight, viewport) {
   const full = env.fullPage;
-  const opts = { path: file, animations: 'disabled', caret: 'hide' };
+  const opts = { path: file, animations: 'disabled', caret: 'hide', timeout: 60000 };
+  opts.fullPage = full;
   if (full && pageHeight > MAX_HEIGHT) opts.clip = { x: 0, y: 0, width: viewport.w, height: MAX_HEIGHT };
-  else opts.fullPage = full;
   await page.screenshot(opts);
   return full ? 'full' : 'screen';
 }
