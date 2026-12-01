@@ -8,9 +8,10 @@ the screenshots and publish them to the `qa-results` branch; the toolkit compare
 | Job | Machine | Browsers | Screenshots |
 |---|---|---|---|
 | Chrome, Edge, Firefox, WebKit | ubuntu-latest | Playwright: Chrome, Edge, Firefox, WebKit (Safari's engine) | Full page, each size |
-| Safari (macOS) | macos-latest | Real Safari via safaridriver | First screen, each size |
-| iPhone Safari (Simulator) | macos-latest | Real Mobile Safari, iPhone 13 mini class (375×812) | Phone screen |
+| Safari + iPhone (macOS) | macos-latest (one machine for both) | Real Safari via safaridriver, then real Mobile Safari in the iPhone Simulator (iPhone 13 mini class, 375×812) | Safari: first screen, each size · iPhone: phone screen |
 | Android Chrome (Emulator) | ubuntu-latest | Real Chrome for Android (375×812) | Full page |
+
+Each browser's results are uploaded as soon as they're ready, so the toolkit fills in while the run continues.
 
 Results: `qa-results` branch → `runs/<run id>/<job>.json` + PNGs. The newest 15 runs are kept.
 

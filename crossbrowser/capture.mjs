@@ -2,7 +2,7 @@
 // Runs on ubuntu-latest in GitHub Actions. Writes <out>/<job>.json plus one PNG per shot.
 import { chromium, firefox, webkit, devices } from 'playwright';
 import path from 'node:path';
-import { env, watch, loadAndPrepare, screenshot, writeResult, parseSize } from './common.mjs';
+import { env, watch, loadAndPrepare, screenshot, writeResult, parseSize, publishNow } from './common.mjs';
 
 const BROWSERS = {
   chrome: { label: 'Chrome', engine: 'Blink', launch: () => chromium.launch({ channel: 'chrome' }) },
@@ -38,6 +38,7 @@ for (const key of env.browsers.filter((b) => BROWSERS[b])) {
   } catch (e) {
     for (const s of env.sizes) result.shots.push({ browser: key, label: def.label, engine: def.engine, size: s, error: `Could not start ${def.label}: ${String(e.message || e).split('\n')[0]}` });
     await writeResult(result);
+    publishNow();
     continue;
   }
   const version = browser.version();
@@ -63,6 +64,7 @@ for (const key of env.browsers.filter((b) => BROWSERS[b])) {
     console.log(`${def.label} ${size.key}: ${shot.error ? 'ERROR ' + shot.error : 'ok'}`);
   }
   await browser.close();
+  publishNow(); // this browser's screenshots appear in the toolkit now, not when every browser is done
 }
 result.finishedAt = new Date().toISOString();
 await writeResult(result);

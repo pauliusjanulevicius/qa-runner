@@ -1,3 +1,5 @@
+import { spawnSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 // Shared helpers for the Playwright-based captures (desktop browsers + Android Chrome).
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -78,6 +80,17 @@ export async function screenshot(page, file, pageHeight, viewport) {
 export async function writeResult(result) {
   await fs.mkdir(env.out, { recursive: true });
   await fs.writeFile(path.join(env.out, `${env.job}.json`), JSON.stringify(result, null, 2));
+}
+
+/**
+ * Upload what this job has so far, so the toolkit shows it before the job ends.
+ * Never fails the capture: the workflow's final "Publish results" step uploads everything anyway.
+ */
+export function publishNow() {
+  if (!process.env.GITHUB_TOKEN && !process.env.QA_REMOTE) return;
+  const here = path.dirname(fileURLToPath(import.meta.url));
+  const r = spawnSync('bash', [path.join(here, 'publish.sh'), env.job, env.out], { stdio: 'inherit', timeout: 120000 });
+  if (r.status !== 0) console.log('Early publish skipped; results will be published at the end.');
 }
 
 export function parseSize(s) {
