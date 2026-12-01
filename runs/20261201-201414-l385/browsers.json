@@ -345,6 +345,337 @@
           "error": "net::ERR_BLOCKED_BY_ORB"
         }
       ]
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "159.0",
+      "size": "1920x1080",
+      "file": "firefox-1920x1080.png",
+      "kind": "full",
+      "loadMs": 1744,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 12335,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "[JavaScript Error: \"Cookie “_tt_enable_cookie” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"The resource from “https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c” was blocked due to MIME type (“application/json”) mismatch (X-Content-Type-Options: nosniff).\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn1” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=55eabca5-0c19-44ed-b073-7b40f6778fc8&u_sclid=96093cb6-7e9e-4b87-8d73-6c156c258255\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn2” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=55eabca5-0c19-44ed-b073-7b40f6778fc8&u_sclid=96093cb6-7e9e-4b87-8d73-6c156c258255\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=55eabca5-0c19-44ed-b073-7b40f6778fc8&u_sclid=96093cb6-7e9e-4b87-8d73-6c156c258255\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=55eabca5-0c19-44ed-b073-7b40f6778fc8&u_sclid=96093cb6-7e9e-4b87-8d73-6c156c258255\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid_r” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=55eabca5-0c19-44ed-b073-7b40f6778fc8&u_sclid=96093cb6-7e9e-4b87-8d73-6c156c258255\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v2” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v4” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "mergeAcceptedTags is not defined",
+        "parseSessionTagSearch is not defined",
+        "[JavaScript Error: \"Cookie “cto_bundle” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "NS_ERROR_CORRUPTED_CONTENT"
+        },
+        {
+          "url": "https://b.applovin.com/v1/pixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "NS_ERROR_UNKNOWN_HOST"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/0017864828852c54899179d9699d927d57",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/00aba2f47c273603607f7d9307f624f245",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://conversions.heatmapcore.com/?data=JTdCJTIyaWRzaXRlJTIyJTNBNDQ4NyUyQyUyMmhlYXRXUHglMjIlM0ElN0IlMjJfaWR2JTIyJTNBJTIyNjEyMDEyMDM5MDAzNTEwMDA3JTIyJTJDJTIyX2lkbCUyMiUzQSUyMjYxMjAxMjAzOTAwMzUxMDAxMyUyMiUyQyUyMl9oc3IlMjIlM0ElNUIxNzY1Njg3MCU1RCUyQyUyMnRhZyUyMiUzQSU3QiUyMmN1c3RvbV90YWclMjIlM0ElMjJob2",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMjAzOTAwMzUxMDAwNyUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMSUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJoZWFkZXI",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "159.0",
+      "size": "768x1024",
+      "file": "firefox-768x1024.png",
+      "kind": "full",
+      "loadMs": 1435,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 14471,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "[JavaScript Error: \"The resource from “https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c” was blocked due to MIME type (“application/json”) mismatch (X-Content-Type-Options: nosniff).\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_tt_enable_cookie” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn1” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=d6aa507e-8491-406a-b483-dc92fd3c2630&u_sclid=f2bc56f3-2486-4b18-8fb5-0cbc89cba8fe\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn2” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=d6aa507e-8491-406a-b483-dc92fd3c2630&u_sclid=f2bc56f3-2486-4b18-8fb5-0cbc89cba8fe\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=d6aa507e-8491-406a-b483-dc92fd3c2630&u_sclid=f2bc56f3-2486-4b18-8fb5-0cbc89cba8fe\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=d6aa507e-8491-406a-b483-dc92fd3c2630&u_sclid=f2bc56f3-2486-4b18-8fb5-0cbc89cba8fe\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid_r” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=d6aa507e-8491-406a-b483-dc92fd3c2630&u_sclid=f2bc56f3-2486-4b18-8fb5-0cbc89cba8fe\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v2” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v4” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "mergeAcceptedTags is not defined",
+        "[JavaScript Error: \"Cookie “cto_bundle” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "parseSessionTagSearch is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "NS_ERROR_CORRUPTED_CONTENT"
+        },
+        {
+          "url": "https://b.applovin.com/v1/pixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/0017864828852c54899179d9699d927d57",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/00aba2f47c273603607f7d9307f624f245",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "NS_ERROR_UNKNOWN_HOST"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://conversions.heatmapcore.com/?data=JTdCJTIyaWRzaXRlJTIyJTNBNDQ4NyUyQyUyMmhlYXRXUHglMjIlM0ElN0IlMjJfaWR2JTIyJTNBJTIyNjEyMDEyMDM5MDY1NjYwMDcxJTIyJTJDJTIyX2lkbCUyMiUzQSUyMjYxMjAxMjAzOTA2NTY2MDAzNSUyMiUyQyUyMl9oc3IlMjIlM0ElNUIxNzY1Njg3MCU1RCUyQyUyMnRhZyUyMiUzQSU3QiUyMmN1c3RvbV90YWclMjIlM0ElMjJob2",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMjAzOTA2NTY2MDA3MSUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMiUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJoZWFkZXI",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMjAzOTA2NTY2MDA3MSUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMiUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJzdGlja3l",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "159.0",
+      "size": "375x812",
+      "file": "firefox-375x812.png",
+      "kind": "full",
+      "loadMs": 1713,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 16351,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "[JavaScript Error: \"The resource from “https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c” was blocked due to MIME type (“application/json”) mismatch (X-Content-Type-Options: nosniff).\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_tt_enable_cookie” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn1” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=7ae8bdff-1683-47f5-a93e-bc9f9b6a1507&u_sclid=bc2c7e40-93f6-40b6-93c6-561f9ce8b1df\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn2” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=7ae8bdff-1683-47f5-a93e-bc9f9b6a1507&u_sclid=bc2c7e40-93f6-40b6-93c6-561f9ce8b1df\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=7ae8bdff-1683-47f5-a93e-bc9f9b6a1507&u_sclid=bc2c7e40-93f6-40b6-93c6-561f9ce8b1df\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=7ae8bdff-1683-47f5-a93e-bc9f9b6a1507&u_sclid=bc2c7e40-93f6-40b6-93c6-561f9ce8b1df\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid_r” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=7ae8bdff-1683-47f5-a93e-bc9f9b6a1507&u_sclid=bc2c7e40-93f6-40b6-93c6-561f9ce8b1df\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v2” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v4” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "mergeAcceptedTags is not defined",
+        "[JavaScript Error: \"Cookie “cto_bundle” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "parseSessionTagSearch is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure.purehealthresearchstore.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure2.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 403
+        },
+        {
+          "url": "https://secure.purehealthresearch.com/cgi-bin/UCAffiliateNetworkPixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "NS_ERROR_CORRUPTED_CONTENT"
+        },
+        {
+          "url": "https://b.applovin.com/v1/pixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/00aba2f47c273603607f7d9307f624f245",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/0017864828852c54899179d9699d927d57",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "NS_ERROR_UNKNOWN_HOST"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bi0&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://conversions.heatmapcore.com/?data=JTdCJTIyaWRzaXRlJTIyJTNBNDQ4NyUyQyUyMmhlYXRXUHglMjIlM0ElN0IlMjJfaWR2JTIyJTNBJTIyNjEyMDEyMDM5MTQ2NjgwMDM0JTIyJTJDJTIyX2lkbCUyMiUzQSUyMjYxMjAxMjAzOTE0NjY4MDAzMiUyMiUyQyUyMl9oc3IlMjIlM0ElNUIxNzY1Njg3MCU1RCUyQyUyMnRhZyUyMiUzQSU3QiUyMmN1c3RvbV90YWclMjIlM0ElMjJob2",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMjAzOTE0NjY4MDAzNCUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMyUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJqcy1oZXJ",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMjAzOTE0NjY4MDAzNCUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMyUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJoZWFkZXI",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        }
+      ]
     }
   ]
 }
