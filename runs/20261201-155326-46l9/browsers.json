@@ -1,0 +1,713 @@
+{
+  "job": "browsers",
+  "runId": "20261201-155326-46l9",
+  "url": "https://purehealthresearch.com/",
+  "startedAt": "2026-12-01T16:01:42.359Z",
+  "shots": [
+    {
+      "browser": "chrome",
+      "label": "Chrome",
+      "engine": "Blink",
+      "version": "158.0.8127.36",
+      "size": "1920x1080",
+      "file": "chrome-1920x1080.png",
+      "kind": "full",
+      "loadMs": 3769,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 12332,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "mergeAcceptedTags is not defined",
+        "parseSessionTagSearch is not defined",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=720168941285b2db6d4bcedf43cfa5833617fda722873a22cc6477ba7bd69b54_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "browser": "chrome",
+      "label": "Chrome",
+      "engine": "Blink",
+      "version": "158.0.8127.36",
+      "size": "768x1024",
+      "file": "chrome-768x1024.png",
+      "kind": "full",
+      "loadMs": 1977,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 14467,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "parseSessionTagSearch is not defined",
+        "mergeAcceptedTags is not defined",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=07f939637a166fdff028e7b4ff24a9b61c09d95c60af37df8619092b99f99bcf_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "browser": "chrome",
+      "label": "Chrome",
+      "engine": "Blink",
+      "version": "158.0.8127.36",
+      "size": "375x812",
+      "file": "chrome-375x812.png",
+      "kind": "full",
+      "loadMs": 1815,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 16345,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "parseSessionTagSearch is not defined",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "mergeAcceptedTags is not defined",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=ff8ae1989c4fc5556eb6d2c9d02a8c2612913f3750368d2546fdca0f9d261bf1_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://form.jotform.com/261973221578060",
+          "status": 0,
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "158.0.4370.45",
+      "size": "1920x1080",
+      "file": "edge-1920x1080.png",
+      "kind": "full",
+      "loadMs": 2046,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 12332,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "parseSessionTagSearch is not defined",
+        "mergeAcceptedTags is not defined",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=6bb2c0c53e54bf2c43c31ca8efb1112a9feb23554e5e02d7379e38bf4e534ece_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "158.0.4370.45",
+      "size": "768x1024",
+      "file": "edge-768x1024.png",
+      "kind": "full",
+      "loadMs": 2054,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 14486,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "parseSessionTagSearch is not defined",
+        "mergeAcceptedTags is not defined",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=07f939637a166fdff028e7b4ff24a9b61c09d95c60af37df8619092b99f99bcf_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "158.0.4370.45",
+      "size": "375x812",
+      "file": "edge-375x812.png",
+      "kind": "full",
+      "loadMs": 1842,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 16345,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document.",
+        "Failed to load resource: net::ERR_NAME_NOT_RESOLVED",
+        "parseSessionTagSearch is not defined",
+        "mergeAcceptedTags is not defined",
+        "flushLateSessionTags is not defined",
+        "flushLateSessionTags is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "net::ERR_NAME_NOT_RESOLVED"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=ff8ae1989c4fc5556eb6d2c9d02a8c2612913f3750368d2546fdca0f9d261bf1_20261201",
+          "status": 0,
+          "error": "net::ERR_BLOCKED_BY_ORB"
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "159.0",
+      "size": "1920x1080",
+      "file": "firefox-1920x1080.png",
+      "kind": "full",
+      "loadMs": 1704,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 12335,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "[JavaScript Error: \"Cookie “_tt_enable_cookie” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"The resource from “https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c” was blocked due to MIME type (“application/json”) mismatch (X-Content-Type-Options: nosniff).\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v2” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v4” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn1” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=0798b7f1-3851-4d8c-8acc-11fe4fe233b0&u_sclid=ed6050cc-de52-4a42-b404-716969960baa\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn2” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=0798b7f1-3851-4d8c-8acc-11fe4fe233b0&u_sclid=ed6050cc-de52-4a42-b404-716969960baa\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=0798b7f1-3851-4d8c-8acc-11fe4fe233b0&u_sclid=ed6050cc-de52-4a42-b404-716969960baa\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=0798b7f1-3851-4d8c-8acc-11fe4fe233b0&u_sclid=ed6050cc-de52-4a42-b404-716969960baa\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid_r” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=0798b7f1-3851-4d8c-8acc-11fe4fe233b0&u_sclid=ed6050cc-de52-4a42-b404-716969960baa\" line: 0}]",
+        "mergeAcceptedTags is not defined",
+        "parseSessionTagSearch is not defined",
+        "[JavaScript Error: \"Cookie “cto_bundle” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "NS_ERROR_CORRUPTED_CONTENT"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/00aba2f47c273603607f7d9307f624f245",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/0017864828852c54899179d9699d927d57",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://b.applovin.com/v1/pixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "NS_ERROR_UNKNOWN_HOST"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://conversions.heatmapcore.com/?data=JTdCJTIyaWRzaXRlJTIyJTNBNDQ4NyUyQyUyMmhlYXRXUHglMjIlM0ElN0IlMjJfaWR2JTIyJTNBJTIyNjEyMDExNjAyNDkwMDUwMDQ5JTIyJTJDJTIyX2lkbCUyMiUzQSUyMjYxMjAxMTYwMjQ5MDA0MDAwNiUyMiUyQyUyMl9oc3IlMjIlM0ElNUIxNzY1Njg3MCU1RCUyQyUyMnRhZyUyMiUzQSU3QiUyMmN1c3RvbV90YWclMjIlM0ElMjJob2",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMTYwMjQ5MDA1MDA0OSUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMSUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJoZWFkZXI",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://ws.heatmap.com/live/record/events",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://analytics.tiktok.com/api/v2/pixel/inter",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://ws.heatmap.com/live/record/events",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMTYwMjQ5MDA1MDA0OSUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMSUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJoZWFkZXI",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://srevents.heatmapcore.com/?idsite=4487&_idl=612011602490040006&_idv=612011602490050049&hsr_vid=8OiC1OWjgl&adata=%7B%22idsite%22%3A%224487%22%2C%22heatmap_hsr%22%3A17656870%2C%22idloghsr%22%3A%22612011602490040006%22%2C%22idvisit%22%3A%22612011602490050049%22%2C%22hsr_vid%22%3A%228OiC1OWjgl%22",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "159.0",
+      "size": "768x1024",
+      "file": "firefox-768x1024.png",
+      "kind": "full",
+      "loadMs": 1761,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 14490,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"The resource from “https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c” was blocked due to MIME type (“application/json”) mismatch (X-Content-Type-Options: nosniff).\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v2” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v4” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_tt_enable_cookie” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn1” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=de18508a-4583-4284-a03e-66add06c82e1&u_sclid=c1cba139-a4b2-4529-93c3-042d21e17853\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn2” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=de18508a-4583-4284-a03e-66add06c82e1&u_sclid=c1cba139-a4b2-4529-93c3-042d21e17853\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=de18508a-4583-4284-a03e-66add06c82e1&u_sclid=c1cba139-a4b2-4529-93c3-042d21e17853\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=de18508a-4583-4284-a03e-66add06c82e1&u_sclid=c1cba139-a4b2-4529-93c3-042d21e17853\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid_r” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=de18508a-4583-4284-a03e-66add06c82e1&u_sclid=c1cba139-a4b2-4529-93c3-042d21e17853\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_bundle” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "parseSessionTagSearch is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "NS_ERROR_CORRUPTED_CONTENT"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/0017864828852c54899179d9699d927d57",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/00aba2f47c273603607f7d9307f624f245",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://b.applovin.com/v1/pixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "NS_ERROR_UNKNOWN_HOST"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://conversions.heatmapcore.com/?data=JTdCJTIyaWRzaXRlJTIyJTNBNDQ4NyUyQyUyMmhlYXRXUHglMjIlM0ElN0IlMjJfaWR2JTIyJTNBJTIyNjEyMDExNjAzMDcwMDAwMDc3JTIyJTJDJTIyX2lkbCUyMiUzQSUyMjYxMjAxMTYwMzA2OTk5MDAyMSUyMiUyQyUyMl9oc3IlMjIlM0ElNUIxNzY1Njg3MCU1RCUyQyUyMnRhZyUyMiUzQSU3QiUyMmN1c3RvbV90YWclMjIlM0ElMjJob2",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMTYwMzA3MDAwMDA3NyUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMiUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJoZWFkZXI",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMTYwMzA3MDAwMDA3NyUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMiUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJzdGlja3l",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://ws.heatmap.com/live/record/events",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        }
+      ]
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "159.0",
+      "size": "375x812",
+      "file": "firefox-375x812.png",
+      "kind": "full",
+      "loadMs": 1473,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 16351,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “cto_tld_test” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_tt_enable_cookie” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"The resource from “https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c” was blocked due to MIME type (“application/json”) mismatch (X-Content-Type-Options: nosniff).\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v2” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “sa-user-id-v4” has been rejected for invalid domain.\" {file: \"https://qvdt3feo.com/events.js\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn1” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=b185a623-002e-44eb-acd5-b5c7cfde59b5&u_sclid=c1a70899-cd0b-48ee-9f0c-960d76a50ebb\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_schn2” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=b185a623-002e-44eb-acd5-b5c7cfde59b5&u_sclid=c1a70899-cd0b-48ee-9f0c-960d76a50ebb\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=b185a623-002e-44eb-acd5-b5c7cfde59b5&u_sclid=c1a70899-cd0b-48ee-9f0c-960d76a50ebb\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=b185a623-002e-44eb-acd5-b5c7cfde59b5&u_sclid=c1a70899-cd0b-48ee-9f0c-960d76a50ebb\" line: 0}]",
+        "[JavaScript Error: \"Cookie “_scid_r” has been rejected because it is in a cross-site context and its “SameSite” is “Lax” or “Strict”.\" {file: \"https://tr.snapchat.com/cm/i?pid=21444b75-45eb-4207-bb22-dc5f286db86b&u_scsid=b185a623-002e-44eb-acd5-b5c7cfde59b5&u_sclid=c1a70899-cd0b-48ee-9f0c-960d76a50ebb\" line: 0}]",
+        "mergeAcceptedTags is not defined",
+        "[JavaScript Error: \"Cookie “cto_bundle” has been rejected for invalid domain.\" {file: \"https://www.purehealthresearch.com/\" line: 0}]",
+        "parseSessionTagSearch is not defined"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/0017864828852c54899179d9699d927d57",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c",
+          "status": 0,
+          "error": "NS_ERROR_CORRUPTED_CONTENT"
+        },
+        {
+          "url": "https://wave.outbrain.com/mtWavesBundler/handler/00aba2f47c273603607f7d9307f624f245",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://b.applovin.com/v1/pixel",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=f3d53faa61832e81b0e92eaf1b85b88e079128010e313a7a65596925c0b1ad8c_20261201",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "NS_ERROR_UNKNOWN_HOST"
+        },
+        {
+          "url": "https://conversions.heatmapcore.com/?data=JTdCJTIyaWRzaXRlJTIyJTNBNDQ4NyUyQyUyMmhlYXRXUHglMjIlM0ElN0IlMjJfaWR2JTIyJTNBJTIyNjEyMDExNjAzMTUwOTQwMDYxJTIyJTJDJTIyX2lkbCUyMiUzQSUyMjYxMjAxMTYwMzE1MDk0MDA3OCUyMiUyQyUyMl9oc3IlMjIlM0ElNUIxNzY1Njg3MCU1RCUyQyUyMnRhZyUyMiUzQSU3QiUyMmN1c3RvbV90YWclMjIlM0ElMjJob2",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMTYwMzE1MDk0MDA2MSUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMyUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJqcy1oZXJ",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        },
+        {
+          "url": "https://visits.heatmapcore.com/?data=JTVCJTdCJTIycmVxdWVzdCUyMiUzQSUyMnNlY3Rpb25fbGV2ZWwlMjIlMkMlMjJldmVudF90eXBlJTIyJTNBJTIyc2Nyb2xsJTIyJTJDJTIyaWR2aXNpdCUyMiUzQSUyMjYxMjAxMTYwMzE1MDk0MDA2MSUyMiUyQyUyMmRldmljZV90eXBlJTIyJTNBMyUyQyUyMmlkc2l0ZSUyMiUzQTQ0ODclMkMlMjJzZWN0aW9uX25hbWUlMjIlM0ElMjJoZWFkZXI",
+          "status": 0,
+          "error": "NS_ERROR_DOM_NETWORK_ERR"
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "label": "WebKit",
+      "engine": "WebKit",
+      "version": "27.2",
+      "size": "1920x1080",
+      "file": "webkit-1920x1080.png",
+      "kind": "full",
+      "loadMs": 2936,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 12251,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Refused to execute https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c as script because \"X-Content-Type-Options: nosniff\" was given and its Content-Type is not a script MIME type.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gtm.purehealthresearch.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gtm.purehealthresearch.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gum.criteo.com\". Protocols, domains, and ports must match.",
+        "Can't find variable: mergeAcceptedTags",
+        "ReferenceError: Can't find variable: parseSessionTagSearch",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://tr.snapchat.com\". Protocols, domains, and ports must match.",
+        "Beacon API cannot load https://re.applovin.com/v1/s. Error resolving “re.applovin.com”: No address associated with hostname",
+        "Failed to load resource: Error resolving “re.applovin.com”: No address associated with hostname",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gum.criteo.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://tr.snapchat.com\". Protocols, domains, and ports must match.",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Load cannot follow more than 20 redirections",
+        "Cannot load image https://cm.g.doubleclick.net/pixel?google_nid=aplv&google_cm&cek=256bcea9-bdff-4d2d-8e6a-26b0dc17a4be due to access control checks.",
+        "Failed to load resource: Load cannot follow more than 20 redirections",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://form.jotform.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://form.jotform.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://form.jotform.com\". Protocols, domains, and ports must match."
+      ],
+      "failedRequests": [
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "Error resolving “re.applovin.com”: No address associated with hostname"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=30a185ad027c4117f9ec0011aacd0add98d40f6904469e93c08c37dd6f771a5a_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=30a185ad027c4117f9ec0011aacd0add98d40f6904469e93c08c37dd6f771a5a_20261201",
+          "status": 0,
+          "error": "Load request cancelled"
+        },
+        {
+          "url": "https://b.applovin.com/v1/gcm/match?google_error=2",
+          "status": 0,
+          "error": "Load cannot follow more than 20 redirections"
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "label": "WebKit",
+      "engine": "WebKit",
+      "version": "27.2",
+      "size": "768x1024",
+      "file": "webkit-768x1024.png",
+      "kind": "full",
+      "loadMs": 2605,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 13872,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Refused to execute https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c as script because \"X-Content-Type-Options: nosniff\" was given and its Content-Type is not a script MIME type.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gtm.purehealthresearch.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gtm.purehealthresearch.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gum.criteo.com\". Protocols, domains, and ports must match.",
+        "Can't find variable: mergeAcceptedTags",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://tr.snapchat.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gum.criteo.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://tr.snapchat.com\". Protocols, domains, and ports must match.",
+        "Beacon API cannot load https://re.applovin.com/v1/s. Error resolving “re.applovin.com”: No address associated with hostname",
+        "Failed to load resource: Error resolving “re.applovin.com”: No address associated with hostname",
+        "ReferenceError: Can't find variable: parseSessionTagSearch",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Load cannot follow more than 20 redirections",
+        "Cannot load image https://cm.g.doubleclick.net/pixel?google_nid=aplv&google_cm&cek=256bcea9-bdff-4d2d-8e6a-26b0dc17a4be due to access control checks.",
+        "Failed to load resource: Load cannot follow more than 20 redirections"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "Error resolving “re.applovin.com”: No address associated with hostname"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=372b0bbbc6cb0b4d25faa34617631430cde709ec08143cef851832304a72c585_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=372b0bbbc6cb0b4d25faa34617631430cde709ec08143cef851832304a72c585_20261201",
+          "status": 0,
+          "error": "Load request cancelled"
+        },
+        {
+          "url": "https://b.applovin.com/v1/gcm/match?google_error=2",
+          "status": 0,
+          "error": "Load cannot follow more than 20 redirections"
+        }
+      ]
+    },
+    {
+      "browser": "webkit",
+      "label": "WebKit",
+      "engine": "WebKit",
+      "version": "27.2",
+      "size": "375x812",
+      "file": "webkit-375x812.png",
+      "kind": "full",
+      "loadMs": 2351,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 16380,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Refused to execute https://api.inboxgeek.com/api/ge_sources/script/714afc84b29c as script because \"X-Content-Type-Options: nosniff\" was given and its Content-Type is not a script MIME type.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gtm.purehealthresearch.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gum.criteo.com\". Protocols, domains, and ports must match.",
+        "Can't find variable: mergeAcceptedTags",
+        "ReferenceError: Can't find variable: parseSessionTagSearch",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://tr.snapchat.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gtm.purehealthresearch.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://gum.criteo.com\". Protocols, domains, and ports must match.",
+        "/www.purehealthresearch.com\" from accessing a frame with origin \"https://tr.snapchat.com\". Protocols, domains, and ports must match.",
+        "Beacon API cannot load https://re.applovin.com/v1/s. Error resolving “re.applovin.com”: No address associated with hostname",
+        "Failed to load resource: Error resolving “re.applovin.com”: No address associated with hostname",
+        "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "Load cannot follow more than 20 redirections",
+        "Cannot load image https://cm.g.doubleclick.net/pixel?google_nid=aplv&google_cm&cek=256bcea9-bdff-4d2d-8e6a-26b0dc17a4be due to access control checks.",
+        "Failed to load resource: Load cannot follow more than 20 redirections"
+      ],
+      "failedRequests": [
+        {
+          "url": "https://re.applovin.com/v1/s",
+          "status": 0,
+          "error": "Error resolving “re.applovin.com”: No address associated with hostname"
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=937bdc2c13dbc1da5ab5ab17af98d58705e5483b7ef6215744af94b9cb39843e_20261201",
+          "status": 404
+        },
+        {
+          "url": "https://www.googletagmanager.com/gtag/js?id=G-Q97SFN0D53&cx=c&gtm=4e6bh1&sign=937bdc2c13dbc1da5ab5ab17af98d58705e5483b7ef6215744af94b9cb39843e_20261201",
+          "status": 0,
+          "error": "Load request cancelled"
+        },
+        {
+          "url": "https://b.applovin.com/v1/gcm/match?google_error=2",
+          "status": 0,
+          "error": "Load cannot follow more than 20 redirections"
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-01T16:03:58.530Z"
+}
