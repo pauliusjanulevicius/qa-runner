@@ -1,0 +1,86 @@
+// Shared helpers for the Playwright-based captures (desktop browsers + Android Chrome).
+import fs from 'node:fs/promises';
+import path from 'node:path';
+
+export const env = {
+  url: process.env.QA_URL,
+  runId: process.env.QA_RUN_ID || 'local',
+  out: process.env.QA_OUT || 'out',
+  job: process.env.QA_JOB || 'browsers',
+  sizes: (process.env.QA_SIZES || '1920x1080,768x1024,375x812').split(',').map((s) => s.trim()).filter(Boolean),
+  browsers: (process.env.QA_BROWSERS || 'chrome').split(',').map((s) => s.trim()).filter(Boolean),
+  fullPage: process.env.QA_FULL_PAGE !== 'false',
+  hideBanners: process.env.QA_HIDE_BANNERS !== 'false',
+};
+
+export const MAX_HEIGHT = 15000; // cap very long pages so screenshots stay manageable
+
+// Common cookie / consent banners (OneTrust, Cookiebot, Usercentrics, Didomi, Quantcast, Osano, Complianz, …).
+export const BANNER_CSS = `
+#onetrust-consent-sdk, #onetrust-banner-sdk, .onetrust-pc-dark-filter, #CybotCookiebotDialog, #CybotCookiebotDialogBodyUnderlay,
+#usercentrics-root, #usercentrics-cmp-ui, #didomi-host, .didomi-popup-open .didomi-popup-backdrop, .qc-cmp2-container, #qc-cmp2-container,
+.osano-cm-window, .cmplz-cookiebanner, .cc-window, .cc-banner, .cookie-notice, #cookie-notice, #cookie-law-info-bar, .cky-consent-container,
+#truste-consent-track, .truste_box_overlay, #sp_message_container, [id^="sp_message_container"], .fc-consent-root, #cmpbox, #cmpbox2,
+[aria-label="cookieconsent"], [class*="cookie-banner" i], [id*="cookie-banner" i], [class*="consent-banner" i], [id*="consent-banner" i]
+{ display: none !important; visibility: hidden !important; }`;
+
+export const FREEZE_CSS = `*, *::before, *::after {
+  animation-duration: 0s !important; animation-delay: 0s !important; animation-iteration-count: 1 !important;
+  transition: none !important; caret-color: transparent !important; scroll-behavior: auto !important; }`;
+
+/** Attach listeners that collect console errors and failed requests. */
+export function watch(page) {
+  const consoleErrors = [];
+  const failedRequests = [];
+  page.on('console', (m) => { if (m.type() === 'error' && consoleErrors.length < 50) consoleErrors.push(m.text().slice(0, 500)); });
+  page.on('pageerror', (e) => { if (consoleErrors.length < 50) consoleErrors.push(String(e && e.message || e).slice(0, 500)); });
+  page.on('requestfailed', (r) => { if (failedRequests.length < 50) failedRequests.push({ url: r.url().slice(0, 300), status: 0, error: (r.failure() || {}).errorText || 'failed' }); });
+  page.on('response', (r) => { if (r.status() >= 400 && failedRequests.length < 50) failedRequests.push({ url: r.url().slice(0, 300), status: r.status() }); });
+  return { consoleErrors, failedRequests };
+}
+
+/** Load the page, trigger lazy content, hide banners, freeze animations, then measure. */
+export async function loadAndPrepare(page, url) {
+  const t0 = Date.now();
+  await page.goto(url, { waitUntil: 'load', timeout: 60000 });
+  const loadMs = Date.now() - t0;
+  await page.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+  if (env.hideBanners) await page.addStyleTag({ content: BANNER_CSS }).catch(() => {});
+  await page.addStyleTag({ content: FREEZE_CSS }).catch(() => {});
+  // Scroll through the page so lazy-loaded images/sections render, then back to the top.
+  await page.evaluate(async (max) => {
+    const step = Math.max(200, Math.floor(window.innerHeight * 0.8));
+    for (let y = 0; y < Math.min(document.documentElement.scrollHeight, max); y += step) {
+      window.scrollTo(0, y);
+      await new Promise((r) => setTimeout(r, 120));
+    }
+    window.scrollTo(0, 0);
+  }, MAX_HEIGHT).catch(() => {});
+  await page.waitForLoadState('networkidle', { timeout: 5000 }).catch(() => {});
+  await page.waitForTimeout(800);
+  const m = await page.evaluate(() => ({
+    viewport: { w: window.innerWidth, h: window.innerHeight },
+    pageHeight: document.documentElement.scrollHeight,
+    overflowX: Math.max(0, document.documentElement.scrollWidth - window.innerWidth),
+  }));
+  return { loadMs, ...m };
+}
+
+export async function screenshot(page, file, pageHeight, viewport) {
+  const full = env.fullPage;
+  const opts = { path: file, animations: 'disabled', caret: 'hide' };
+  if (full && pageHeight > MAX_HEIGHT) opts.clip = { x: 0, y: 0, width: viewport.w, height: MAX_HEIGHT };
+  else opts.fullPage = full;
+  await page.screenshot(opts);
+  return full ? 'full' : 'screen';
+}
+
+export async function writeResult(result) {
+  await fs.mkdir(env.out, { recursive: true });
+  await fs.writeFile(path.join(env.out, `${env.job}.json`), JSON.stringify(result, null, 2));
+}
+
+export function parseSize(s) {
+  const [w, h] = s.toLowerCase().split('x').map(Number);
+  return { w, h, key: `${w}x${h}` };
+}

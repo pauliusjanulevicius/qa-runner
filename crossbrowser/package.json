@@ -1,0 +1,9 @@
+{
+  "name": "qa-crossbrowser",
+  "private": true,
+  "description": "Screenshot capture for QA Toolkit's Cross-Browser tab (runs in GitHub Actions).",
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}
