@@ -1,0 +1,56 @@
+{
+  "job": "browsers",
+  "runId": "20261203-095015-nyfw",
+  "url": "https://virilitycopilot.com/otb",
+  "startedAt": "2026-12-03T09:51:34.250Z",
+  "shots": [
+    {
+      "browser": "chrome",
+      "label": "Chrome",
+      "engine": "Blink",
+      "version": "158.0.8127.88",
+      "size": "1920x1080",
+      "file": "chrome-1920x1080.png",
+      "kind": "full",
+      "loadMs": 1345,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 1152,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document."
+      ],
+      "failedRequests": [
+        {
+          "url": "https://virilitycopilot.com/img/video/play-img.gif",
+          "status": 0,
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    },
+    {
+      "browser": "chrome",
+      "label": "Chrome",
+      "engine": "Blink",
+      "version": "158.0.8127.88",
+      "size": "768x1024",
+      "file": "chrome-768x1024.png",
+      "kind": "full",
+      "loadMs": 1038,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 1024,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document."
+      ],
+      "failedRequests": []
+    }
+  ]
+}
