@@ -66,6 +66,69 @@
         "Permissions policy violation: unload is not allowed in this document."
       ],
       "failedRequests": []
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "159.0.4402.55",
+      "size": "1920x1080",
+      "file": "edge-1920x1080.png",
+      "kind": "full",
+      "loadMs": 922,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 8285,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document."
+      ],
+      "failedRequests": []
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "159.0.4402.55",
+      "size": "768x1024",
+      "file": "edge-768x1024.png",
+      "kind": "full",
+      "loadMs": 723,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 10036,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document."
+      ],
+      "failedRequests": []
+    },
+    {
+      "browser": "edge",
+      "label": "Edge",
+      "engine": "Blink",
+      "version": "159.0.4402.55",
+      "size": "375x812",
+      "file": "edge-375x812.png",
+      "kind": "full",
+      "loadMs": 777,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 11141,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document."
+      ],
+      "failedRequests": []
     }
   ]
 }
