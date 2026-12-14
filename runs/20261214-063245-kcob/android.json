@@ -1,0 +1,35 @@
+{
+  "job": "android",
+  "runId": "20261214-063245-kcob",
+  "url": "https://mindsupportdaily.com/order-now",
+  "startedAt": "2026-12-14T06:34:29.027Z",
+  "shots": [
+    {
+      "browser": "android",
+      "label": "Android Chrome",
+      "engine": "Blink",
+      "real": true,
+      "size": "375x812",
+      "file": "android-375x812.png",
+      "device": "sdk_gphone64_x86_64 (emulator)",
+      "version": "113.0.0.0",
+      "kind": "full",
+      "loadMs": 9337,
+      "viewport": {
+        "w": 375,
+        "h": 708
+      },
+      "pageHeight": 11086,
+      "overflowX": 0,
+      "consoleErrors": [],
+      "failedRequests": [
+        {
+          "url": "https://service3.purehealthresearch.com/adnypeu",
+          "status": 0,
+          "error": "net::ERR_ABORTED"
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-14T06:34:58.196Z"
+}
