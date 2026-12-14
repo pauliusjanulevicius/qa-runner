@@ -1,0 +1,84 @@
+{
+  "job": "safari",
+  "runId": "20261214-063245-kcob",
+  "url": "https://mindsupportdaily.com/order-now",
+  "startedAt": "2026-12-14T06:32:59.703941Z",
+  "shots": [
+    {
+      "browser": "safari",
+      "label": "Safari",
+      "engine": "WebKit",
+      "real": true,
+      "version": "27.2",
+      "size": "1920x1080",
+      "file": "safari-1920x1080.png",
+      "kind": "screen",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "note": "Real Safari captures the first screen only (WebDriver limitation). Console errors aren't available.",
+      "loadMs": 6347,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 8304,
+      "overflowX": 0,
+      "dpr": 1,
+      "screen": {
+        "w": 1024,
+        "h": 674
+      }
+    },
+    {
+      "browser": "safari",
+      "label": "Safari",
+      "engine": "WebKit",
+      "real": true,
+      "version": "27.2",
+      "size": "768x1024",
+      "file": "safari-768x1024.png",
+      "kind": "screen",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "note": "Real Safari captures the first screen only (WebDriver limitation). Console errors aren't available.",
+      "loadMs": 1676,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 10026,
+      "overflowX": 0,
+      "dpr": 1,
+      "screen": {
+        "w": 1024,
+        "h": 674
+      }
+    },
+    {
+      "browser": "safari",
+      "label": "Safari",
+      "engine": "WebKit",
+      "real": true,
+      "version": "27.2",
+      "size": "375x812",
+      "file": "safari-375x812.png",
+      "kind": "screen",
+      "consoleErrors": [],
+      "failedRequests": [],
+      "note": "Real Safari captures the first screen only (WebDriver limitation). Console errors aren't available.",
+      "loadMs": 964,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 11148,
+      "overflowX": 0,
+      "dpr": 1,
+      "screen": {
+        "w": 1024,
+        "h": 674
+      }
+    }
+  ],
+  "finishedAt": "2026-12-14T06:33:39.948790Z"
+}
