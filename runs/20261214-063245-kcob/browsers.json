@@ -186,6 +186,63 @@
       "dpr": 1,
       "consoleErrors": [],
       "failedRequests": []
+    },
+    {
+      "browser": "webkit",
+      "label": "WebKit",
+      "engine": "WebKit",
+      "version": "27.2",
+      "size": "1920x1080",
+      "file": "webkit-1920x1080.png",
+      "kind": "full",
+      "loadMs": 1010,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 8303,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "browser": "webkit",
+      "label": "WebKit",
+      "engine": "WebKit",
+      "version": "27.2",
+      "size": "768x1024",
+      "file": "webkit-768x1024.png",
+      "kind": "full",
+      "loadMs": 841,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 10044,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "browser": "webkit",
+      "label": "WebKit",
+      "engine": "WebKit",
+      "version": "27.2",
+      "size": "375x812",
+      "file": "webkit-375x812.png",
+      "kind": "full",
+      "loadMs": 971,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 11167,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [],
+      "failedRequests": []
     }
   ]
 }
