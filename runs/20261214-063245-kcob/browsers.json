@@ -1,0 +1,71 @@
+{
+  "job": "browsers",
+  "runId": "20261214-063245-kcob",
+  "url": "https://mindsupportdaily.com/order-now",
+  "startedAt": "2026-12-14T06:33:46.289Z",
+  "shots": [
+    {
+      "browser": "chrome",
+      "label": "Chrome",
+      "engine": "Blink",
+      "version": "158.0.8127.88",
+      "size": "1920x1080",
+      "file": "chrome-1920x1080.png",
+      "kind": "full",
+      "loadMs": 1937,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 8285,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document."
+      ],
+      "failedRequests": []
+    },
+    {
+      "browser": "chrome",
+      "label": "Chrome",
+      "engine": "Blink",
+      "version": "158.0.8127.88",
+      "size": "768x1024",
+      "file": "chrome-768x1024.png",
+      "kind": "full",
+      "loadMs": 906,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 10036,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document."
+      ],
+      "failedRequests": []
+    },
+    {
+      "browser": "chrome",
+      "label": "Chrome",
+      "engine": "Blink",
+      "version": "158.0.8127.88",
+      "size": "375x812",
+      "file": "chrome-375x812.png",
+      "kind": "full",
+      "loadMs": 695,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 11141,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [
+        "Permissions policy violation: unload is not allowed in this document."
+      ],
+      "failedRequests": []
+    }
+  ]
+}
