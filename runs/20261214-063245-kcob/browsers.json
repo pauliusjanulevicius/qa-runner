@@ -129,6 +129,63 @@
         "Permissions policy violation: unload is not allowed in this document."
       ],
       "failedRequests": []
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "162.0",
+      "size": "1920x1080",
+      "file": "firefox-1920x1080.png",
+      "kind": "full",
+      "loadMs": 1149,
+      "viewport": {
+        "w": 1920,
+        "h": 1080
+      },
+      "pageHeight": 8285,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "162.0",
+      "size": "768x1024",
+      "file": "firefox-768x1024.png",
+      "kind": "full",
+      "loadMs": 846,
+      "viewport": {
+        "w": 768,
+        "h": 1024
+      },
+      "pageHeight": 10038,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [],
+      "failedRequests": []
+    },
+    {
+      "browser": "firefox",
+      "label": "Firefox",
+      "engine": "Gecko",
+      "version": "162.0",
+      "size": "375x812",
+      "file": "firefox-375x812.png",
+      "kind": "full",
+      "loadMs": 778,
+      "viewport": {
+        "w": 375,
+        "h": 812
+      },
+      "pageHeight": 11139,
+      "overflowX": 0,
+      "dpr": 1,
+      "consoleErrors": [],
+      "failedRequests": []
     }
   ]
 }
